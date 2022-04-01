@@ -11,3 +11,4 @@ Sur le HoloLens :
 
 Démarrer le HoloLens avant de le brancher à l'ordinateur <br>
 Dès que le projet est installé sur le HoloLens, le projet s'ouvre automatiquement. <br>
+Par la suite, il sera possible de le trouver parmi les applications dans le menu principale.
