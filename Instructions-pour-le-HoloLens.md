@@ -1,11 +1,11 @@
 Sur l'ordinateur : 
 
 Télécharger le projet sur votre ordinateur <br>
-Ouvrir le build final avec Visual Studio <br>
+Décompresser les fichiers <br>
+Ouvrir le dossier BuildFinal et double-cliquez sur le fichier TestHoloLens. et ouvrir ce dernier avec Visual Studio <br>
 Choisir Release - ARM64 - Device <br>
 Brancher le HoloLens à l'ordinateur avec le câble USB-C <br>
-Démarrer le projet sans le débogage <br>
-Attendre que le tout soit terminé <br>
+Démarrer le projet sans le déboggage <br>
 
 Sur le HoloLens : 
 
